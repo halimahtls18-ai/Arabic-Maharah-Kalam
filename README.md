@@ -1,15 +1,22 @@
 # Arabic Maharah Kalam Driller
 
-Aplikasi interaktif untuk melatih kemampuan Sharaf dan Kalam Bahasa Arab.
+Aplikasi interaktif berbasis Python yang dirancang untuk membantu mahasiswa melatih kemampuan Sharaf dan Kalam (berbicara/bercakap) dalam Bahasa Arab.
 
-## Fitur
-- Drilling Maharah Kalam interaktif.
-- Evaluasi otomatis untuk level Pemula-Menengah.
-- Integrasi Google Gemini API.
+## Identitas Mahasiswa
+- **Nama:** [Halimah Tulsadiah]
+- **NIM:** [1232030185]
 
-## Cara Menjalankan
-1. Pastikan Python sudah terinstal.
-2. Clone atau download repository ini.
-3. Instal library yang dibutuhkan:
+## Maharah dan Level
+- **Maharah:** Maharah Kalam (Keterampilan Berbicara)
+- **Level:** [Pemula]
+- **Alasan:** Saya memilih maharah ini karena mahasiswa seringkali mengalami hambatan dalam praktik langsung berbahasa Arab. Aplikasi ini hadir untuk memberikan simulasi drilling agar pengguna lebih percaya diri dalam menyusun kalimat dan memahami struktur Sharaf secara praktis.
+
+## Layanan API
+- **API:** Google Gemini API (Generative AI)
+- **Fungsi:** Menyediakan model kecerdasan buatan untuk memberikan feedback otomatis, koreksi tata bahasa, dan simulasi percakapan yang edukatif.
+
+## Cara Instalasi & Menjalankan
+1. **Clone repository ini:**
    ```bash
-   pip install -r requirements.txt
+   git clone [https://github.com/halimahtls18-ai/Arabic-Maharah-Kalam.git](https://github.com/halimahtls18-ai/Arabic-Maharah-Kalam.git)
+   cd Arabic-Maharah-Kalam
